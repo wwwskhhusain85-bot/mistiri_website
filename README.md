@@ -1,8 +1,5 @@
-# mistiri_website
+# Mistiri App Website
 
-Static website files for **Mistiri** (GitHub Pages).
-
-- Default language: English (`en`)
-- Language switcher: English, Bengali (`bn`), Hindi (`hi`), Urdu (`ur`, RTL), Tamil (`ta`), Malayalam (`ml`), Assamese (`as`)
-- Includes `#refunds` section on `index.html` plus standalone `cancellation-and-refund.html`
-- GitHub Pages URL: `https://wwwskhhusain85-bot.github.io/mistiri_website/`
+- Original teal/cyan hero (`#0d9488` -> `#0891b2`), cards, steps, and footer preserved
+- Default language: English (`en`) with switcher for Bangla (`bn`), Hindi (`hi`), Urdu (`ur`, RTL), Tamil (`ta`), Malayalam (`ml`), and Assamese (`as`)
+- Includes `refund.html` (matching `terms.html` layout) plus a summary card on `index.html`
