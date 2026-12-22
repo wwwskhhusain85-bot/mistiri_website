@@ -1,102 +1,263 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mistiri - Home Services App | মিস্ত্রি অ্যাপ</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mistiri — Home Services &amp; Technician Platform</title>
+  <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
-    <nav class="navbar">
-        <div class="container">
-            <a href="index.html" class="logo">🔧 Mistiri</a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="privacy.html">Privacy Policy</a></li>
-                <li><a href="terms.html">Terms</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </div>
+  <header class="topbar">
+    <strong data-i18n="brand">Mistiri</strong>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#services" data-i18n="nav_services">Services</a>
+      <a href="#refunds" data-i18n="nav_refunds">Cancellation &amp; Refund</a>
+      <a href="./privacy.html" data-i18n="nav_privacy">Privacy</a>
+      <a href="./terms.html" data-i18n="nav_terms">Terms</a>
+      <a href="./contact.html" data-i18n="nav_contact">Contact</a>
     </nav>
+    <div class="lang-wrap">
+      <label for="langSelect" data-i18n="lang_label">Language</label>
+      <select id="langSelect" class="lang-select" aria-label="Language selector">
+        <option value="en" selected>English</option>
+        <option value="bn">বাংলা (Bangla)</option>
+        <option value="hi">हिन्दी (Hindi)</option>
+        <option value="ur">اردو (Urdu)</option>
+        <option value="ta">தமிழ் (Tamil)</option>
+        <option value="ml">മലയാളം (Malayalam)</option>
+        <option value="as">অসমীয়া (Assamese)</option>
+      </select>
+    </div>
+  </header>
 
-    <header class="hero">
-        <div class="container">
-            <h1>Mistiri</h1>
-            <p class="subtitle">আপনার ঘরের সব কাজের সমাধান | Your Trusted Home Services Partner</p>
-            <p class="description">
-                AC মেরামত, ফ্রিজ সার্ভিসিং, ইলেকট্রিক্যাল কাজ থেকে শুরু করে যেকোনো হোম রিপেয়ার — 
-                Mistiri অ্যাপের মাধ্যমে দক্ষ মিস্ত্রি খুঁজে নিন সহজেই।
-            </p>
-            <a href="https://play.google.com" class="btn" target="_blank">Download App</a>
-        </div>
-    </header>
-
-    <section class="services">
-        <div class="container">
-            <h2>আমাদের সেবাসমূহ | Our Services</h2>
-            <div class="service-grid">
-                <div class="service-card">
-                    <div class="icon">❄️</div>
-                    <h3>AC Repair & Installation</h3>
-                    <p>এসি মেরামত, ইনস্টলেশন ও আনইনস্টলেশন</p>
-                </div>
-                <div class="service-card">
-                    <div class="icon">🧊</div>
-                    <h3>Refrigerator Service</h3>
-                    <p>ফ্রিজ ও ফ্রিজার মেরামত ও মেইনটেন্যান্স</p>
-                </div>
-                <div class="service-card">
-                    <div class="icon">🔧</div>
-                    <h3>General Home Repair</h3>
-                    <p>সাধারণ ঘরের মেরামত ও রক্ষণাবেক্ষণ</p>
-                </div>
-                <div class="service-card">
-                    <div class="icon">⚡</div>
-                    <h3>Appliance Maintenance</h3>
-                    <p>হোম অ্যাপ্লায়েন্স সার্ভিসিং</p>
-                </div>
-            </div>
-        </div>
+  <main>
+    <section class="hero card">
+      <h1 data-i18n="hero_title">Trusted Home Technicians Across India</h1>
+      <p data-i18n="hero_subtitle">
+        Book electricians, plumbers, carpenters, AC repair, and cleaning with transparent pricing.
+      </p>
     </section>
 
-    <section class="how-it-works">
-        <div class="container">
-            <h2>কিভাবে কাজ করে | How It Works</h2>
-            <div class="steps">
-                <div class="step">
-                    <span class="step-number">1</span>
-                    <h3>সেবা সিলেক্ট করুন</h3>
-                    <p>আপনার প্রয়োজনীয় সার্ভিস বেছে নিন</p>
-                </div>
-                <div class="step">
-                    <span class="step-number">2</span>
-                    <h3>লোকেশন দিন</h3>
-                    <p>আপনার ঠিকানা ও সমস্যার বিবরণ দিন</p>
-                </div>
-                <div class="step">
-                    <span class="step-number">3</span>
-                    <h3>রিকোয়েস্ট সাবমিট করুন</h3>
-                    <p>সার্ভিস রিকোয়েস্ট পাঠান</p>
-                </div>
-                <div class="step">
-                    <span class="step-number">4</span>
-                    <h3>মিস্ত্রি আসবে</h3>
-                    <p>দক্ষ টেকনিশিয়ান আপনার দরজায় পৌঁছে যাবে</p>
-                </div>
-            </div>
-        </div>
+    <section id="services" class="section card">
+      <h2 data-i18n="services_title">Core Services</h2>
+      <ul>
+        <li data-i18n="srv_1">Electrical, plumbing, and appliance repairs</li>
+        <li data-i18n="srv_2">Carpentry, masonry, painting, and tiling</li>
+        <li data-i18n="srv_3">PIN-code based serviceability checks</li>
+      </ul>
     </section>
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Mistiri App. All rights reserved.</p>
-            <div class="footer-links">
-                <a href="privacy.html">Privacy Policy</a>
-                <a href="terms.html">Terms of Service</a>
-                <a href="contact.html">Contact Us</a>
-            </div>
-        </div>
-    </footer>
+    <section id="refunds" class="section card">
+      <h2 data-i18n="refund_title">Cancellation &amp; Refund Policy</h2>
+      <p data-i18n="refund_intro">
+        Clear rules for booking cancellations, inspection charges, and refunds on Mistiri.
+      </p>
+      <ul>
+        <li data-i18n="refund_1">Before technician dispatch: Free cancellation with no fee.</li>
+        <li data-i18n="refund_2">After dispatch or on-site inspection: Applicable travel or visiting fees may apply.</li>
+        <li data-i18n="refund_3">Technician cancellation or no-show: Free rescheduling or full advance refund.</li>
+        <li data-i18n="refund_4">Completed work &amp; refunds: Initiated to the original payment method within 5–7 business days after verification.</li>
+      </ul>
+      <div class="note">
+        <a href="./cancellation-and-refund.html" data-i18n="refund_link">View full Cancellation &amp; Refund Policy page</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span data-i18n="footer_copy">© 2026 Mistiri. All rights reserved.</span>
+    <a href="#refunds" data-i18n="nav_refunds">Cancellation &amp; Refund</a>
+    <a href="./privacy.html" data-i18n="nav_privacy">Privacy</a>
+    <a href="./terms.html" data-i18n="nav_terms">Terms</a>
+    <a href="./contact.html" data-i18n="nav_contact">Contact</a>
+  </footer>
+
+  <script>
+    const RTL_LANGS = new Set(["ur"]);
+    const TRANSLATIONS = {
+      en: {
+        brand: "Mistiri",
+        nav_services: "Services",
+        nav_refunds: "Cancellation & Refund",
+        nav_privacy: "Privacy",
+        nav_terms: "Terms",
+        nav_contact: "Contact",
+        lang_label: "Language",
+        hero_title: "Trusted Home Technicians Across India",
+        hero_subtitle: "Book electricians, plumbers, carpenters, AC repair, and cleaning with transparent pricing.",
+        services_title: "Core Services",
+        srv_1: "Electrical, plumbing, and appliance repairs",
+        srv_2: "Carpentry, masonry, painting, and tiling",
+        srv_3: "PIN-code based serviceability checks",
+        refund_title: "Cancellation & Refund Policy",
+        refund_intro: "Clear rules for booking cancellations, inspection charges, and refunds on Mistiri.",
+        refund_1: "Before technician dispatch: Free cancellation with no fee.",
+        refund_2: "After dispatch or on-site inspection: Applicable travel or visiting fees may apply.",
+        refund_3: "Technician cancellation or no-show: Free rescheduling or full advance refund.",
+        refund_4: "Completed work & refunds: Initiated to the original payment method within 5–7 business days after verification.",
+        refund_link: "View full Cancellation & Refund Policy page",
+        footer_copy: "© 2026 Mistiri. All rights reserved."
+      },
+      bn: {
+        brand: "মিস্ত্রি (Mistiri)",
+        nav_services: "সেবাসমূহ",
+        nav_refunds: "বাতিল ও রিফান্ড",
+        nav_privacy: "গোপনীয়তা",
+        nav_terms: "শর্তাবলি",
+        nav_contact: "যোগাযোগ",
+        lang_label: "ভাষা",
+        hero_title: "সারা ভারতে নির্ভরযোগ্য হোম টেকনিশিয়ান",
+        hero_subtitle: "ইলেকট্রিশিয়ান, প্লাম্বার, কাঠমিস্ত্রি, এসি সার্ভিস ও ক্লিনিং বুক করুন স্বচ্ছ খরচে।",
+        services_title: "প্রধান সেবা",
+        srv_1: "ইলেকট্রিক্যাল, প্লাম্বিং ও অ্যাপ্লায়েন্স মেরামত",
+        srv_2: "কাঠের কাজ, রাজমিস্ত্রি, পেইন্টিং ও টাইলিং",
+        srv_3: "পিনকোড অনুযায়ী সার্ভিস যাচাই",
+        refund_title: "বাতিল ও রিফান্ড নীতিমালা",
+        refund_intro: "মিস্ত্রি প্ল্যাটফর্মে বুকিং বাতিল, ভিজিট ফি এবং রিফান্ডের স্পষ্ট নিয়ম।",
+        refund_1: "টেকনিশিয়ান রওনা হওয়ার আগে: বিনামূল্যে বাতিল করা যাবে।",
+        refund_2: "রওনা হওয়ার পর বা ভিজিটের পর: প্রযোজ্য যাতায়াত বা ভিজিট চার্জ লাগতে পারে।",
+        refund_3: "টেকনিশিয়ান বাতিল করলে বা না এলে: বিনামূল্যে রিশিডিউল বা সম্পূর্ণ অগ্রিম রিফান্ড।",
+        refund_4: "সম্পন্ন কাজ ও রিফান্ড: যাচাইয়ের পর ৫–৭ কর্মদিবসের মধ্যে মূল পেমেন্ট মাধ্যমে ফেরত দেওয়া হয়।",
+        refund_link: "সম্পূর্ণ বাতিল ও রিফান্ড নীতিমালা দেখুন",
+        footer_copy: "© ২০২৬ মিস্ত্রি। সর্বস্বত্ব সংরক্ষিত।"
+      },
+      hi: {
+        brand: "Mistiri",
+        nav_services: "सेवाएं",
+        nav_refunds: "रद्दीकरण और रिफंड",
+        nav_privacy: "गोपनीयता",
+        nav_terms: "नियम व शर्तें",
+        nav_contact: "संपर्क",
+        lang_label: "भाषा",
+        hero_title: "पूरे भारत में भरोसेमंद होम टेक्नीशियन",
+        hero_subtitle: "इलेक्ट्रीशियन, प्लंबर, कारपेंटर, एसी रिपेयर और क्लीनिंग बुक करें स्पष्ट कीमतों पर।",
+        services_title: "मुख्य सेवाएं",
+        srv_1: "इलेक्ट्रिकल, प्लंबिंग और अप्लायंस रिपेयर",
+        srv_2: "कारपेंट्री, राजमिस्त्री, पेंटिंग और टाइलिंग",
+        srv_3: "पिनकोड के आधार पर उपलब्धता जांच",
+        refund_title: "रद्दीकरण और रिफंड नीति",
+        refund_intro: "Mistiri पर बुकिंग रद्द करने, विज़िट शुल्क और रिफंड के स्पष्ट नियम।",
+        refund_1: "टेक्नीशियन निकलने से पहले: बिना किसी शुल्क के रद्दीकरण।",
+        refund_2: "निकलने या निरीक्षण के बाद: लागू यात्रा या विज़िट शुल्क लग सकता है।",
+        refund_3: "टेक्नीशियन द्वारा रद्दीकरण या न आने पर: मुफ्त रीशेड्यूल या पूरा अग्रिम रिफंड।",
+        refund_4: "पूर्ण कार्य और रिफंड: सत्यापन के बाद 5–7 कार्यदिवसों में मूल माध्यम में रिफंड।",
+        refund_link: "पूरी रद्दीकरण और रिफंड नीति देखें",
+        footer_copy: "© 2026 Mistiri. सर्वाधिकार सुरक्षित।"
+      },
+      ur: {
+        brand: "Mistiri",
+        nav_services: "خدمات",
+        nav_refunds: "منسوخی اور ریفنڈ",
+        nav_privacy: "رازداری",
+        nav_terms: "شرائط",
+        nav_contact: "رابطہ",
+        lang_label: "زبان",
+        hero_title: "پورے بھارت میں قابل اعتماد ہوم ٹیکنیشنز",
+        hero_subtitle: "الیکٹریشن، پلمبر، بڑھئی، اے سی مرمت اور صفائی شفاف نرخوں پر بُک کریں۔",
+        services_title: "اہم خدمات",
+        srv_1: "برقی، پلمبنگ اور آلات کی مرمت",
+        srv_2: "لکڑی کا کام، راج مستری، پینٹنگ اور ٹائلنگ",
+        srv_3: "پن کوڈ کے مطابق سروس کی دستیابی",
+        refund_title: "منسوخی اور ریفنڈ پالیسی",
+        refund_intro: "Mistiri پر بُکنگ منسوخی، وزٹ چارجز اور ریفنڈ کے واضح اصول۔",
+        refund_1: "ٹیکنیشن کی روانگی سے پہلے: مفت منسوخی۔",
+        refund_2: "روانگی یا معائنے کے بعد: متعلقہ سفر یا وزٹ فیس لاگو ہو سکتی ہے۔",
+        refund_3: "ٹیکنیشن کی منسوخی یا عدم آمد: مفت ری شیڈول یا مکمل ایڈوانس واپسی۔",
+        refund_4: "مکمل کام اور ریفنڈ: تصدیق کے بعد 5–7 کاروباری دنوں میں اصل طریقے سے واپسی۔",
+        refund_link: "مکمل منسوخی اور ریفنڈ پالیسی دیکھیں",
+        footer_copy: "© 2026 Mistiri. جملہ حقوق محفوظ ہیں۔"
+      },
+      ta: {
+        brand: "Mistiri",
+        nav_services: "சேவைகள்",
+        nav_refunds: "ரத்து மற்றும் பணத்தைத் திரும்பப் பெறுதல்",
+        nav_privacy: "தனியுரிமை",
+        nav_terms: "விதிமுறைகள்",
+        nav_contact: "தொடர்பு",
+        lang_label: "மொழி",
+        hero_title: "இந்தியா முழுவதும் நம்பகமான வீட்டுத் தொழில்நுட்ப வல்லுநர்கள்",
+        hero_subtitle: "எலக்ட்ரீஷியன், பிளம்பர், தச்சர், ஏசி பழுது மற்றும் சுத்தம் வெளிப்படையான கட்டணத்தில் முன்பதிவு செய்யுங்கள்.",
+        services_title: "முக்கிய சேவைகள்",
+        srv_1: "மின், குழாய் மற்றும் உபகரண பழுது",
+        srv_2: "தச்சு, கொத்தனார், வண்ணம் மற்றும் டைல்ஸ் பணி",
+        srv_3: "பின்கோட் அடிப்படையில் சேவை சரிபார்ப்பு",
+        refund_title: "ரத்து மற்றும் பணத்தைத் திரும்பப் பெறும் கொள்கை",
+        refund_intro: "Mistiri-ல் முன்பதிவு ரத்து, வருகை கட்டணம் மற்றும் பணத்தைத் திரும்பப் பெறுவதற்கான விதிகள்.",
+        refund_1: "தொழில்நுட்ப வல்லுநர் புறப்படும் முன்: கட்டணமின்றி ரத்து செய்யலாம்.",
+        refund_2: "புறப்பட்ட பின் அல்லது ஆய்வுக்குப் பின்: பயண அல்லது வருகை கட்டணம் பொருந்தலாம்.",
+        refund_3: "வல்லுநர் ரத்து செய்தால் அல்லது வராவிட்டால்: இலவச மறுநிர்ணயம் அல்லது முழு முன்பணத் திருப்பிச் செலுத்தல்.",
+        refund_4: "முடிந்த பணி & பணத்தைத் திரும்பப் பெறுதல்: சரிபார்ப்புக்குப் பின் 5–7 வேலை நாட்களில் அசல் முறையில் திரும்பும்.",
+        refund_link: "முழு ரத்து மற்றும் பணத்தைத் திரும்பப் பெறும் கொள்கையைக் காண்க",
+        footer_copy: "© 2026 Mistiri. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை."
+      },
+      ml: {
+        brand: "Mistiri",
+        nav_services: "സേവനങ്ങൾ",
+        nav_refunds: "റദ്ദാക്കലും റീഫണ്ടും",
+        nav_privacy: "സ്വകാര്യത",
+        nav_terms: "നിബന്ധനകൾ",
+        nav_contact: "ബന്ധപ്പെടുക",
+        lang_label: "ഭാഷ",
+        hero_title: "ഇന്ത്യയിലുടനീളം വിശ്വസനീയമായ ഹോം ടെക്നീഷ്യൻമാർ",
+        hero_subtitle: "ഇലക്ട്രീഷ്യൻ, പ്ലംബർ, കാർപെന്റർ, എസി റിപ്പയർ, ക്ലീനിംഗ് എന്നിവ സുതാര്യ നിരക്കിൽ ബുക്ക് ചെയ്യൂ.",
+        services_title: "പ്രധാന സേവനങ്ങൾ",
+        srv_1: "ഇലക്ട്രിക്കൽ, പ്ലംബിംഗ്, ഉപകരണ അറ്റകുറ്റപ്പണികൾ",
+        srv_2: "മരപ്പണി, കല്പണി, പെയിന്റിംഗ്, ടൈലിംഗ്",
+        srv_3: "പിൻകോഡ് അടിസ്ഥാനത്തിലുള്ള സേവന പരിശോധന",
+        refund_title: "റദ്ദാക്കൽ & റീഫണ്ട് നയം",
+        refund_intro: "Mistiri-ലെ ബുക്കിംഗ് റദ്ദാക്കൽ, വിസിറ്റ് ചാർജ്, റീഫണ്ട് എന്നിവയുടെ വ്യക്തമായ നിയമങ്ങൾ.",
+        refund_1: "ടെക്നീഷ്യൻ പുറപ്പെടുന്നതിന് മുമ്പ്: സൗജന്യ റദ്ദാക്കൽ.",
+        refund_2: "പുറപ്പെട്ടതിന് ശേഷമോ പരിശോധനയ്ക്ക് ശേഷമോ: യാത്രാ അല്ലെങ്കിൽ വിസിറ്റ് ഫീസ് ബാധകമാകാം.",
+        refund_3: "ടെക്നീഷ്യൻ റദ്ദാക്കിയാൽ അല്ലെങ്കിൽ എത്തിയില്ലെങ്കിൽ: സൗജന്യ റീഷെഡ്യൂൾ അല്ലെങ്കിൽ മുഴുവൻ അഡ്വാൻസ് റീഫണ്ട്.",
+        refund_4: "പൂർത്തിയായ ജോലി & റീഫണ്ട്: പരിശോധനയ്ക്ക് ശേഷം 5–7 പ്രവൃത്തി ദിവസങ്ങൾക്കുള്ളിൽ യഥാർത്ഥ മാർഗ്ഗത്തിലേക്ക്.",
+        refund_link: "മുഴുവൻ റദ്ദാക്കൽ & റീഫണ്ട് നയം കാണുക",
+        footer_copy: "© 2026 Mistiri. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തം."
+      },
+      as: {
+        brand: "Mistiri",
+        nav_services: "সেৱাসমূহ",
+        nav_refunds: "বাতিল আৰু ৰিফাণ্ড",
+        nav_privacy: "গোপনীয়তা",
+        nav_terms: "চৰ্তাৱলী",
+        nav_contact: "যোগাযোগ",
+        lang_label: "ভাষা",
+        hero_title: "সমগ্ৰ ভাৰতত বিশ্বাসযোগ্য ঘৰুৱা টেকনিচিয়ান",
+        hero_subtitle: "ইলেক্ট্ৰিচিয়ান, প্লাম্বাৰ, কাঠমিস্ত্ৰী, এচি মেৰামতি আৰু চাফাই বুক কৰক স্পষ্ট মূল্যত।",
+        services_title: "মূল সেৱাসমূহ",
+        srv_1: "ইলেক্ট্ৰিকেল, প্লাম্বিং আৰু সঁজুলি মেৰামতি",
+        srv_2: "কাঠৰ কাম, ৰাজমিস্ত্ৰী, ৰং আৰু টাইলিং",
+        srv_3: "পিনক’ড অনুসৰি সেৱা পৰীক্ষা",
+        refund_title: "বাতিল আৰু ৰিফাণ্ড নীতি",
+        refund_intro: "Mistiri-ত বুকিং বাতিল, ভিজিট মাচুল আৰু ৰিফাণ্ডৰ স্পষ্ট নিয়ম।",
+        refund_1: "টেকনিচিয়ান ওলোৱাৰ আগতে: বিনামূলীয়াকৈ বাতিল কৰিব পাৰিব।",
+        refund_2: "ওলোৱাৰ পিছত বা পৰীক্ষাৰ পিছত: প্ৰযোজ্য যাতায়াত বা ভিজিট মাচুল লাগিব পাৰে।",
+        refund_3: "টেকনিচিয়ানে বাতিল কৰিলে বা নাহিলে: বিনামূলীয়া ৰি-ছিডিউল বা সম্পূৰ্ণ অগ্ৰিম ৰিফাণ্ড।",
+        refund_4: "সম্পূৰ্ণ কাম আৰু ৰিফাণ্ড: পৰীক্ষাৰ পিছত ৫–৭ কাৰ্যদিবসৰ ভিতৰত মূল মাধ্যমত ঘূৰাই দিয়া হয়।",
+        refund_link: "সম্পূৰ্ণ বাতিল আৰু ৰিফাণ্ড নীতি চাওক",
+        footer_copy: "© ২০২৬ Mistiri. সৰ্বস্বত্ব সংৰক্ষিত।"
+      }
+    };
+
+    const selectEl = document.getElementById("langSelect");
+    function applyLang(lang) {
+      const dict = TRANSLATIONS[lang] || TRANSLATIONS.en;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = RTL_LANGS.has(lang) ? "rtl" : "ltr";
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+      try { localStorage.setItem("mistiri_lang", lang); } catch (_) {}
+    }
+
+    const saved = (() => {
+      try { return localStorage.getItem("mistiri_lang"); } catch (_) { return null; }
+    })();
+    const initial = saved && TRANSLATIONS[saved] ? saved : "en";
+    selectEl.value = initial;
+    applyLang(initial);
+
+    selectEl.addEventListener("change", (e) => applyLang(e.target.value));
+  </script>
 </body>
 </html>
