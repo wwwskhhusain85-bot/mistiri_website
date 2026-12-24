@@ -1,7 +1,9 @@
-const CACHE_NAME = "mistiri-pwa-v1";
+const CACHE_NAME = "mistiri-pwa-v2";
 const CORE_ASSETS = [
   "/",
   "/index.html",
+  "/app/",
+  "/app/index.html",
   "/style.css",
   "/manifest.json",
   "/site.webmanifest",
