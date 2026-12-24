@@ -50,6 +50,20 @@
   <script>
     if ("serviceWorker" in navigator) {
       window.addEventListener("load", function () {
+        navigator.serviceWorker.getRegistrations().then(function (registrations) {
+          registrations.forEach(function (registration) {
+            if (registration.scope.indexOf("/app/") >= 0) {
+              registration.unregister();
+            }
+          });
+        }).catch(function () {});
+        if ("caches" in window) {
+          caches.keys().then(function (keys) {
+            keys.forEach(function (key) {
+              if (key.indexOf("mistiri") >= 0) caches.delete(key);
+            });
+          }).catch(function () {});
+        }
         navigator.serviceWorker.register("/app/service-worker.js?v=v2", { scope: "/app/" }).catch(function () {});
       });
     }
