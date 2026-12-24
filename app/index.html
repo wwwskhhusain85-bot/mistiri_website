@@ -45,6 +45,14 @@
   <link rel="manifest" href="manifest.json">
 </head>
 <body>
+  <noscript>Mistiri needs JavaScript to run.</noscript>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("/app/service-worker.js").catch(function () {});
+      });
+    }
+  </script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
