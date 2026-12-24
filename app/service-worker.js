@@ -1,4 +1,4 @@
-const CACHE_NAME = "mistiri-app-v1";
+const CACHE_NAME = "mistiri-app-v2";
 const APP_SHELL = [
   "/app/",
   "/app/index.html",
@@ -37,22 +37,21 @@ self.addEventListener("fetch", (event) => {
   if (!url.pathname.startsWith("/app/")) return;
 
   event.respondWith(
-    caches.match(event.request).then((cached) => {
-      if (cached) return cached;
-      return fetch(event.request)
-        .then((response) => {
-          if (response && response.status === 200) {
-            const copy = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
-          }
-          return response;
-        })
-        .catch(() => {
-          if (event.request.mode === "navigate") {
-            return caches.match("/app/index.html");
-          }
-          return new Response("", { status: 503, statusText: "Offline" });
-        });
-    })
+    fetch(event.request)
+      .then((response) => {
+        if (response && response.status === 200) {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+        }
+        return response;
+      })
+      .catch(async () => {
+        const cached = await caches.match(event.request);
+        if (cached) return cached;
+        if (event.request.mode === "navigate") {
+          return caches.match("/app/index.html");
+        }
+        return new Response("", { status: 503, statusText: "Offline" });
+      })
   );
 });

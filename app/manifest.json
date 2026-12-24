@@ -5,7 +5,7 @@
     "scope": "/app/",
     "display": "standalone",
     "background_color": "#ffffff",
-    "theme_color": "#16a34a",
+    "theme_color": "#16805A",
     "description": "Book trusted Mistiri home service professionals online.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
