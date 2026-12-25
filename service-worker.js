@@ -1,9 +1,12 @@
-const CACHE_NAME = "mistiri-pwa-v2";
+const CACHE_NAME = "mistiri-pwa-v3";
 const CORE_ASSETS = [
   "/",
   "/index.html",
   "/app/",
   "/app/index.html",
+  "/partner/",
+  "/partner/index.html",
+  "/partner/manifest.json",
   "/style.css",
   "/manifest.json",
   "/site.webmanifest",
@@ -23,7 +26,11 @@ self.addEventListener("install", (event) => {
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+      Promise.all(
+        keys
+          .filter((k) => k.startsWith("mistiri-pwa-") && k !== CACHE_NAME)
+          .map((k) => caches.delete(k))
+      )
     )
   );
   self.clients.claim();
@@ -32,7 +39,7 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
   const url = new URL(event.request.url);
-  if (url.origin !== self.location.origin) return;
+  if (url.origin !== self.location.origin || url.pathname.toLowerCase().endsWith(".apk")) return;
 
   event.respondWith(
     fetch(event.request)

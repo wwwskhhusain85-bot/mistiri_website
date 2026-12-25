@@ -121,6 +121,44 @@ body {
     box-shadow: 0 10px 25px rgba(0,0,0,0.15);
 }
 
+.partner-app {
+    background: #ecfeff;
+    text-align: center;
+}
+
+.partner-app h2 {
+    margin-bottom: 14px;
+}
+
+.partner-app p {
+    max-width: 760px;
+    margin: 0 auto 24px;
+    color: #475569;
+}
+
+.partner-app .partner-app-note {
+    margin: 16px auto 0;
+    font-size: 0.9rem;
+}
+
+.partner-app-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.partner-app .btn {
+    background: #0d9488;
+    color: #ffffff;
+}
+
+.partner-app .partner-download {
+    background: #ffffff;
+    color: #0d9488;
+    border: 1px solid #0d9488;
+}
+
 /* Sections */
 section {
     padding: 80px 0;
